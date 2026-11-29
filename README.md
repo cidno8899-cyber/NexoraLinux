@@ -15,3 +15,7 @@ By downloading or installing Nexora, you acknowledge that:
 **Important:** Installing an operating system can modify or erase existing data. Proceed carefully and make sure you understand each installation step before continuing.
 
 This disclaimer does not exclude any liability that cannot legally be excluded under applicable law.
+
+INSTALLATION 
+
+https://drive.google.com/file/d/1oA6hLVLiBUQQ-P-DxZelxcoZTrAZCv7J/view?usp=sharing
